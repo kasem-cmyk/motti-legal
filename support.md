@@ -12,7 +12,7 @@ Questions, bug reports, a recipe that looks wrong, or anything else about the ap
 No. Motti works without an account, and everything stays on your iPhone.
 
 **How do I delete my data?**
-Open Motti → Settings → Delete my account and data. This is immediate and permanent.
+Open Motti → Settings → Delete account. This is immediate and permanent.
 
 **How do I cancel my subscription?**
 Subscriptions are managed by Apple, not inside Motti. On your iPhone: Settings → your name → Subscriptions → Motti → Cancel Subscription. Deleting the app does not cancel it.

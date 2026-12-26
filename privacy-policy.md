@@ -119,7 +119,7 @@ You may, at any time:
 - **Withdraw your consent**, by deleting your data and the app;
 - **Complain** to the Office of the Privacy Commissioner of Canada (priv.gc.ca) if you believe your rights have not been respected.
 
-**To delete your data,** open Settings in the app and tap **Delete my account and data**. This is immediate and permanent: everything Motti stored on your device is erased. It does not cancel a subscription; cancel it in your Apple ID settings.
+**To delete your data,** open Settings in the app and tap **Delete account**. This is immediate and permanent: everything Motti stored on your device is erased. It does not cancel a subscription; cancel it in your Apple ID settings.
 
 For anything else — access, a copy of your data, subscription information, or a question — email m.bows@outlook.com. We will respond within **30 days**.
 

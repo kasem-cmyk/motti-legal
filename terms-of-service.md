@@ -109,7 +109,7 @@ To the fullest extent permitted by applicable law, our total liability to you fo
 
 ## 10. Ending these Terms
 
-You may stop using Motti at any time. To erase everything it stored, open Settings → **Delete my account and data**, or uninstall the app. This is immediate and permanent.
+You may stop using Motti at any time. To erase everything it stored, open Settings → **Delete account**, or uninstall the app. This is immediate and permanent.
 
 We may suspend your access if you materially breach these Terms, or if we discontinue the service. If we discontinue the service while you hold a paid subscription, you may request a refund of the unused portion through Apple.
 
