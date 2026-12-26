@@ -4,8 +4,8 @@ title: Motti — Legal
 
 # Motti
 
-Legal documents and support for the Motti meal planning app.
+Legal documents for the Motti app.
 
 - [Privacy Policy](privacy-policy)
-- [Terms of Use](terms-of-use)
+- [Terms of Service](terms-of-service)
 - [Support](support)
