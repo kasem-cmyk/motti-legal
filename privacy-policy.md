@@ -4,8 +4,8 @@ title: Privacy Policy
 
 # Privacy Policy — Motti
 
-**Last updated:** December 25, 2026
-**Effective:** December 25, 2026
+**Last updated:** December 27, 2026
+**Effective:** December 27, 2026
 
 **By using Motti, you agree to the collection and use of information as described in this policy.**
 
@@ -19,7 +19,7 @@ Questions about this policy, or requests to exercise any of the rights described
 
 Motti is a meal planning app. It builds a weekly menu around your household, budget, diet and allergies, shows the recipes, and turns the week into one grocery list.
 
-**Motti has no accounts.** You never give us a name, an email address or a password. There is no Motti server holding your meal plans.
+**An account is optional.** Motti works fully without one, and then everything stays on your iPhone. If you choose to **sign in with Apple**, your plan is backed up on our server so it can come back on another iPhone or iPad. Motti never asks for a password.
 
 ## 3. Information the app uses
 
@@ -46,24 +46,39 @@ Motti is a meal planning app. It builds a weekly menu around your household, bud
 | Notes you write on recipes | To show them next time you open the recipe |
 | Your unit preference (US or metric) | To display quantities the way you like |
 
-### 3.3 All of it stays on your device
+### 3.3 Without an account, it stays on your device
 
-**Everything in Sections 3.1 and 3.2 is stored only on your iPhone, in the app's own storage. It is never sent to us or to anyone else.** It stays there until you delete it in the app or uninstall Motti, either of which erases it.
+**If you do not sign in, everything in Sections 3.1 and 3.2 is stored only on your device, in the app's own storage. It is never sent to us or to anyone else.** It stays there until you delete it in the app or uninstall Motti, either of which erases it.
 
-Your diet, allergy and restriction choices can say something about your health. They are used only on your device to filter recipes, and never leave it.
+Your diet, allergy and restriction choices can say something about your health. Without an account, they are used only on your device to filter recipes, and never leave it.
 
-### 3.4 Subscription information
+### 3.4 If you sign in with Apple (optional)
 
-If you buy a subscription, RevenueCat (see Section 6) receives an anonymous app user ID generated on your device, your purchase receipts from Apple, and basic technical information such as your iOS version and App Store country. This is the only information about you that leaves your device.
+Signing in is your choice, and you can use Motti fully without it. If you sign in with Apple, our server keeps:
+
+| Data | Why |
+|---|---|
+| The name and email address Apple shares with us. If you choose "Hide My Email", this is a private relay address created by Apple | To identify your account |
+| Your Apple user identifier | To recognise you when you sign in again |
+| A sign-in session: when it was created, the IP address and the type of device and app it came from | To keep you signed in and protect your account |
+| **A backup of your plan:** everything in Sections 3.1 and 3.2, including your diet, allergy and restriction choices, your menus, grocery lists, saved recipes and notes | To restore your plan when you sign in on another iPhone or iPad, or after reinstalling Motti |
+
+The backup is updated automatically a few seconds after you change something in the app. Because it includes your diet and allergy choices, which can say something about your health, **signing in is your explicit consent to keeping them on our server** for this purpose. You can withdraw it at any time by deleting your account (Section 9).
+
+Signing out keeps the plan on your device and the backup on our server. **Deleting your account erases both.**
+
+### 3.5 Subscription information
+
+If you buy a subscription, RevenueCat (see Section 6) receives an anonymous app user ID generated on your device, your purchase receipts from Apple, and basic technical information such as your iOS version and App Store country. RevenueCat does not receive your Motti account, name or email address. Without an account, this is the only information about you that leaves your device.
 
 ## 4. What we do **not** collect
 
 We want to be specific, because many apps in this category collect far more:
 
-- **No account, name, email address or password.** Motti works without signing in.
+- **No password, and no account required.** Motti works without signing in. A name and email address are kept only if you choose to sign in with Apple (Section 3.4).
 - **No analytics, no tracking SDKs, no advertising identifiers, no crash reporting.** The app contains no third-party analytics or advertising code of any kind, and never asks for permission to track you.
 - **No push notification tokens.** Reminders are scheduled locally on your device by the operating system. Nothing about them is sent to any server.
-- **No meal plans, grocery lists, notes, diet or allergy information.** See Section 3.3.
+- **No meal plans, grocery lists, notes, diet or allergy information, unless you sign in.** Without an account they stay on your device (Section 3.3). With an account they are kept only as your backup (Section 3.4), and never used for anything else.
 - **No phone number, postal address, contacts, photos, precise location or health app data.**
 - **No payment card details.** Purchases are processed by Apple; we never see your payment information.
 - **No automated decision-making or profiling.** Menus are generated on your device from your own choices, and nothing about them produces legal or similarly significant effects on you.
@@ -72,7 +87,9 @@ We want to be specific, because many apps in this category collect far more:
 
 The information in Sections 3.1 and 3.2 is processed on your device to provide the service you asked for: building your menus and grocery lists.
 
-The subscription information in Section 3.4 is processed to provide the subscription you bought, and to meet tax and accounting obligations.
+If you sign in, the account information and backup in Section 3.4 are processed to provide the account and backup you asked for.
+
+The subscription information in Section 3.5 is processed to provide the subscription you bought, and to meet tax and accounting obligations.
 
 **We do not sell your personal information, and we do not share it for advertising or marketing purposes.**
 
@@ -80,29 +97,32 @@ The subscription information in Section 3.4 is processed to provide the subscrip
 
 | Recipient | What they receive | Why |
 |---|---|---|
-| **Apple** | Purchase and subscription events | Apple processes payments and tells the app whether your subscription is active. |
-| **RevenueCat, Inc.** | The anonymous app user ID, purchase receipts and the technical information in Section 3.4 | They manage subscription state on our behalf. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy). |
+| **Apple** | Purchase and subscription events; if you sign in, the sign-in request | Apple processes payments and tells the app whether your subscription is active. If you use Sign in with Apple, Apple confirms who you are to Motti. |
+| **Cloudflare, Inc.** | If you sign in: your account and the backup of your plan (Section 3.4) | Cloudflare runs our server and its database, which store them on our behalf. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). |
+| **RevenueCat, Inc.** | The anonymous app user ID, purchase receipts and the technical information in Section 3.5 | They manage subscription state on our behalf. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy). |
 
-**Where this information is stored.** RevenueCat, Inc. is a company established in the United States, and stores subscription information there. Your subscription information may to that extent be subject to the laws of another jurisdiction. By subscribing you consent to this.
+**Where this information is stored.** RevenueCat, Inc. and Cloudflare, Inc. are companies established in the United States. RevenueCat stores subscription information there; Cloudflare may store and process your account and backup in the United States or in other countries where it operates. Your information may to that extent be subject to the laws of another jurisdiction. By subscribing, or by signing in, you consent to this.
 
 **Stores.** Motti shows the names and logos of grocery stores so you can pick where you shop. Motti does not send those stores any information about you, and has no connection with them.
 
 **Two other situations in which information may be disclosed:**
 
 - **Legal obligations.** We may disclose information if the law requires it, or in response to a valid request from a public authority or a court.
-- **Business transfer.** If Motti is ever sold, merged, or transferred, the subscription information held by RevenueCat may pass to the acquirer, which would remain bound by this policy. We would notify you in the app before that took effect.
+- **Business transfer.** If Motti is ever sold, merged, or transferred, the subscription information held by RevenueCat, and any accounts and backups, may pass to the acquirer, which would remain bound by this policy. We would notify you in the app before that took effect.
 
 Outside of these, we do not disclose your information to anyone.
 
 ## 7. How long we keep it
 
 - **Information on your device:** until you delete it in the app or uninstall Motti.
+- **Your account and backup (if you sign in):** until you delete your account in the app. They are then erased from our server immediately. Sign-in sessions expire on their own and are erased with the account.
 - **Subscription information:** kept by Apple and RevenueCat for as long as needed to provide the subscription and as the law requires for accounting.
 
 ## 8. How we protect it
 
-- Your meal information never leaves your device, so it is protected by your iPhone's own security, including its passcode and data encryption.
-- Traffic between the app and RevenueCat uses HTTPS.
+- Without an account, your meal information never leaves your device, so it is protected by your device's own security, including its passcode and data encryption.
+- If you sign in, your backup can only be read or changed by your own signed-in session, and is stored by Cloudflare, which encrypts data at rest.
+- Traffic between the app and our server, and between the app and RevenueCat, uses HTTPS.
 
 No system is perfectly secure, and we cannot guarantee absolute security.
 
@@ -119,7 +139,7 @@ You may, at any time:
 - **Withdraw your consent**, by deleting your data and the app;
 - **Complain** to the Office of the Privacy Commissioner of Canada (priv.gc.ca) if you believe your rights have not been respected.
 
-**To delete your data,** open Settings in the app and tap **Delete account**. This is immediate and permanent: everything Motti stored on your device is erased. It does not cancel a subscription; cancel it in your Apple ID settings.
+**To delete your data,** open Settings in the app and tap **Delete account**. This is immediate and permanent: everything Motti stored on your device is erased and, if you signed in, your account and its backup are erased from our server. It does not cancel a subscription; cancel it in your Apple ID settings.
 
 For anything else — access, a copy of your data, subscription information, or a question — email m.bows@outlook.com. We will respond within **30 days**.
 
@@ -127,9 +147,9 @@ For anything else — access, a copy of your data, subscription information, or 
 
 You additionally have the right to **restrict** or **object to** our processing, to **data portability**, and to lodge a complaint with your national supervisory authority (for example, your country's data protection authority, or the UK Information Commissioner's Office).
 
-Our legal basis for processing subscription information is **performance of a contract** and, for accounting records, **legal obligation**. Diet and allergy choices are processed only on your device and are never collected by us. As noted in Section 4, we do not carry out automated decision-making or profiling about you.
+Our legal basis for processing subscription information, and the account and backup if you sign in, is **performance of a contract** and, for accounting records, **legal obligation**. Without an account, diet and allergy choices are processed only on your device and are never collected by us. If you sign in, keeping them in your backup relies on your **explicit consent**, which you withdraw by deleting your account. As noted in Section 4, we do not carry out automated decision-making or profiling about you.
 
-Because RevenueCat operates outside the EEA and UK, transfers rely on your explicit consent to that transfer, together with the safeguards RevenueCat has in place, such as the European Commission's Standard Contractual Clauses.
+Because RevenueCat and Cloudflare operate outside the EEA and UK, transfers rely on your explicit consent to that transfer, together with the safeguards they have in place, such as the European Commission's Standard Contractual Clauses.
 
 ### If you are a California resident (CCPA/CPRA)
 

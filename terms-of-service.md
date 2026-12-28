@@ -4,8 +4,8 @@ title: Terms of Service
 
 # Terms of Service — Motti
 
-**Last updated:** December 25, 2026
-**Effective:** December 25, 2026
+**Last updated:** December 27, 2026
+**Effective:** December 27, 2026
 
 By using Motti, you agree to these Terms. If you do not agree, do not use the app.
 
@@ -16,7 +16,7 @@ Motti is a meal planning app. It suggests a weekly menu around your household, b
 Motti is:
 
 - an independent app, **not affiliated with, endorsed by, or sponsored by** any grocery store or supermarket chain whose name or logo appears in it;
-- a planning tool that runs on your own device;
+- a planning tool that runs on your own device, with an optional backup if you sign in with Apple;
 - a source of suggestions, which you decide whether to follow.
 
 Motti does **not**:
@@ -24,7 +24,7 @@ Motti does **not**:
 - sell groceries, place orders, or know the real shelf prices of any store;
 - give medical, nutritional or dietary advice;
 - guarantee that a recipe is free of any allergen;
-- store your plans anywhere other than your own device.
+- store your plans anywhere other than your own device, unless you sign in with Apple to back them up.
 
 Store names and logos belong to their respective owners and are used only to let you identify where you shop.
 
@@ -50,9 +50,13 @@ If you are 13 or older but below the digital age of consent where you live — u
 
 You must also be able to enter into a binding contract to buy a subscription.
 
-## 4. No account
+## 4. Account (optional)
 
-Motti works without an account. Your answers, menus, lists and notes are stored on your device only. **We do not back them up:** if you delete the app or your data, or lose your device, they cannot be recovered.
+Motti works without an account. Without one, your answers, menus, lists and notes are stored on your device only. **They are not backed up:** if you delete the app or your data, or lose your device, they cannot be recovered.
+
+You may instead **sign in with Apple**. Your plan is then backed up automatically and comes back when you sign in again, on the same or another device. You are responsible for the Apple Account you sign in with. Deleting your Motti account (Settings → **Delete account**) erases your account and its backup; it does not cancel a subscription.
+
+The backup is provided to help you, without a guarantee that it will always be available or complete.
 
 ## 5. Subscription
 
@@ -103,13 +107,13 @@ Motti is a tool for planning meals. **It is not a medical device, a treatment, o
 
 Motti — its design, code, recipes, texts, photos and features, excluding third-party trademarks — belongs to us. You may not copy, modify, distribute or create derivative works from the app, or use our name or branding without permission. You may share your own menus and grocery lists for personal use.
 
-To the fullest extent permitted by applicable law, our total liability to you for any claim relating to Motti is limited to **the greater of the amount you paid us in the twelve months before the claim arose, or 50 CAD**. We are not liable for indirect, incidental or consequential damages, including loss of your plans or data stored on your device.
+To the fullest extent permitted by applicable law, our total liability to you for any claim relating to Motti is limited to **the greater of the amount you paid us in the twelve months before the claim arose, or 50 CAD**. We are not liable for indirect, incidental or consequential damages, including loss of your plans, your backup, or data stored on your device.
 
 **Nothing in this section excludes liability that cannot be excluded by applicable law.**
 
 ## 10. Ending these Terms
 
-You may stop using Motti at any time. To erase everything it stored, open Settings → **Delete account**, or uninstall the app. This is immediate and permanent.
+You may stop using Motti at any time. To erase everything it stored, open Settings → **Delete account**. This is immediate and permanent, and also erases your account and backup if you signed in. Uninstalling the app erases what is on your device, but not an account or its backup.
 
 We may suspend your access if you materially breach these Terms, or if we discontinue the service. If we discontinue the service while you hold a paid subscription, you may request a refund of the unused portion through Apple.
 
